@@ -6,7 +6,6 @@ import CityToCityRoutes from "@/components/landing/CityToCityRoutes";
 import PremiumFleet from "@/components/landing/PremiumFleet";
 import GlobalCoverage from "@/components/landing/GlobalCoverage";
 import HowItWorks from "@/components/landing/HowItWorks";
-import ClientReviews from "@/components/landing/ClientReviews";
 import IntroSplit from "@/components/premium/IntroSplit";
 import FAQSection, { homeFaqs } from "@/components/landing/FAQSection";
 import TravelExperienceCTA from "@/components/landing/TravelExperienceCTA";
@@ -65,7 +64,8 @@ export default function Index() {
       <PremiumFleet />
       <GlobalCoverage />
       <HowItWorks />
-      <ClientReviews />
+      {/* Client reviews hidden until real customer reviews are available (client request, 2026-12-02).
+          Re-enable: import ClientReviews from "@/components/landing/ClientReviews" and render <ClientReviews /> here. */}
       <FAQSection />
       <TravelExperienceCTA />
 

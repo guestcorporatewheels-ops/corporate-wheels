@@ -73,6 +73,7 @@ import AdminLayout from "@/components/admin/AdminLayout";
 import AdminGuard from "@/components/admin/AdminGuard";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import { ThemeSync } from "@/hooks/use-theme";
+import BookingLeadTimeGuard from "@/components/booking/BookingLeadTimeGuard";
 
 const queryClient = new QueryClient();
 
@@ -84,6 +85,7 @@ function RootLayout({ showFooter = true }: { showFooter?: boolean }) {
       <Outlet />
       <CookieBanner />
       <ChatWidget />
+      <BookingLeadTimeGuard />
       {showFooter && <Footer />}
     </div>
   );

@@ -1,3 +1,4 @@
+import { BookingLeadNote } from "@/components/booking/BookingLeadTimeGuard";
 import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { loadLogistifieBundle } from "@/lib/logistifie";
@@ -180,6 +181,7 @@ export default function HeroSection() {
               Fast booking with instant confirmations and free cancellations up
               to 24 hours.
             </p>
+            <BookingLeadNote className="mt-2" />
           </div>
         </motion.div>
       </div>

@@ -285,8 +285,8 @@ export default function LimousineService() {
           Limo Service in the City
         </h2>
         <img
-          src="/images/client/rolls-royce-phantom.jpg"
-          alt="City Limo"
+          src="/images/fleet-premium/vintage-classic.jpg"
+          alt="Classic black vintage limousine"
           className="rounded-xl shadow-2xl mb-8 w-full object-cover border-4 border-corporate-gold/20"
         />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">

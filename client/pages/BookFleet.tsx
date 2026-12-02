@@ -1,3 +1,4 @@
+import { BookingLeadNote } from "@/components/booking/BookingLeadTimeGuard";
 import { useEffect } from "react";
 import Seo from "@/components/Seo";
 import { loadLogistifieBundle } from "@/lib/logistifie";
@@ -27,6 +28,7 @@ export default function BookFleet() {
             masteraccountid="9987250"
           />
           </div>
+          <BookingLeadNote className="mt-5" />
         </div>
       </section>
     </main>

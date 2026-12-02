@@ -1,3 +1,4 @@
+import { BookingLeadNote } from "@/components/booking/BookingLeadTimeGuard";
 import { FormEvent, ReactNode, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -338,6 +339,7 @@ export default function SocialConnect() {
               bookingtypes="oneway,hourly,airportpickup"
             />
           </div>
+          <BookingLeadNote className="mt-5" />
         </div>
       </section>
 
