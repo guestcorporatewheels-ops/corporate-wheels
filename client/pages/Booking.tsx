@@ -1,3 +1,4 @@
+import BookingBackButton from "@/components/booking/BookingBackButton";
 import { BookingLeadNote } from "@/components/booking/BookingLeadTimeGuard";
 import { useEffect } from "react";
 import Seo from "@/components/Seo";
@@ -19,6 +20,9 @@ export default function Booking() {
       />
       <section className="pt-28 pb-16">
         <div className="container max-w-4xl logistifie-page">
+          <div className="mb-6">
+            <BookingBackButton />
+          </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-center">
             Book your chauffeur
           </h1>

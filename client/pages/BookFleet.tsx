@@ -1,3 +1,4 @@
+import BookingBackButton from "@/components/booking/BookingBackButton";
 import { BookingLeadNote } from "@/components/booking/BookingLeadTimeGuard";
 import { useEffect } from "react";
 import Seo from "@/components/Seo";
@@ -21,6 +22,9 @@ export default function BookFleet() {
       />
       <section className="pt-28 pb-16">
         <div className="container max-w-5xl logistifie-page">
+          <div className="mb-6">
+            <BookingBackButton />
+          </div>
           <div className="rounded-3xl bg-[#05080f] text-neutral-100 p-4 sm:p-8 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.6)] ring-1 ring-[#E3A501]/25 dark:rounded-none dark:bg-transparent dark:p-0 dark:shadow-none dark:ring-0">
           <booking-widget
             primarycolor="#E3A501"
