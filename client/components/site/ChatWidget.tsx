@@ -11,7 +11,7 @@ import { STORAGE_KEY as COOKIE_CONSENT_KEY } from "@/components/site/CookieBanne
 
 const STORAGE_KEY = "corporate-wheels-chat";
 
-const WHATSAPP_NUMBER = "4403333553755";
+const WHATSAPP_NUMBER = "447351111355"; // 07351111355
 const WHATSAPP_MESSAGE =
   "Hi Corporate Wheels, I'd like to enquire about a chauffeur booking.";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
@@ -164,7 +164,7 @@ export default function ChatWidget() {
           {
             role: "assistant",
             content:
-              "Sorry, I couldn't reach our system just now. Please call or WhatsApp us on +44 (0)333 355 3755 using the button below.",
+              "Sorry, I couldn't reach our system just now. Please call us on +44 (0)333 355 3755, or WhatsApp us on 07351111355 using the button below.",
           },
         ],
       }));

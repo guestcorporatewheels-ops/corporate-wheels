@@ -73,7 +73,7 @@ const SOCIAL_LINKS = [
   },
   {
     label: "WhatsApp",
-    href: "https://wa.me/4403333553755?text=Hi%20Corporate%20Wheels%2C%20I%27d%20like%20to%20enquire%20about%20a%20chauffeur%20booking.",
+    href: "https://wa.me/447351111355?text=Hi%20Corporate%20Wheels%2C%20I%27d%20like%20to%20enquire%20about%20a%20chauffeur%20booking.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-9 w-9" aria-hidden="true">
         <circle cx="12" cy="12" r="12" fill="#25D366" />
