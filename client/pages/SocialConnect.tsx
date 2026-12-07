@@ -36,7 +36,9 @@ const PHONE_DISPLAY = "+44 (0)7351 111 355";
 const PHONE_LINK = "tel:+447351111355";
 const WHATSAPP_LINK = "https://wa.me/447351111355";
 const EMAIL = "info@corporatewheels.co.uk";
-const GOOGLE_REVIEW_LINK = "https://g.page/r/CXkLfyisI0GqEAI/review";
+// The previous link (g.page/r/CXkLfyisI0GqEAI/review) opened another business ("Zia Health Care").
+// Paste Corporate Wheels' own review link from Google Business Profile → "Ask for reviews" to show the button again.
+const GOOGLE_REVIEW_LINK = "";
 
 type ThankYouKind = "contact" | "review" | null;
 
@@ -362,15 +364,17 @@ export default function SocialConnect() {
             <p className="mt-6 font-heading text-xl italic text-corporate-gold">
               “Share your experience with us.”
             </p>
-            <Button
-              asChild
-              className="mt-8 h-auto w-full rounded-xl bg-[#E3A501] px-8 py-3.5 text-base font-bold text-black hover:bg-[#F4C430] sm:w-auto"
-            >
-              <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noreferrer">
-                <Star className="mr-2 size-4 fill-black" />
-                Leave a Google review
-              </a>
-            </Button>
+            {GOOGLE_REVIEW_LINK && (
+              <Button
+                asChild
+                className="mt-8 h-auto w-full rounded-xl bg-[#E3A501] px-8 py-3.5 text-base font-bold text-black hover:bg-[#F4C430] sm:w-auto"
+              >
+                <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noreferrer">
+                  <Star className="mr-2 size-4 fill-black" />
+                  Leave a Google review
+                </a>
+              </Button>
+            )}
             <p className="mt-5 text-sm text-[#9CA3AF]">
               Your feedback helps us continue delivering journeys that feel
               effortless.

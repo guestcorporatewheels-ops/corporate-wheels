@@ -69,7 +69,7 @@ export default function CityToCity() {
   const [selectedRoute, setSelectedRoute] = useState<number | null>(null);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white dark:from-black via-gray-900 to-white dark:to-black text-neutral-900 dark:text-white">
+    <div className="min-h-screen bg-gradient-to-b from-white dark:from-black via-neutral-100 dark:via-gray-900 to-white dark:to-black text-neutral-900 dark:text-white">
       <Seo
         title="City-to-City Chauffeur Transfers"
         description="Fixed-rate intercity chauffeur travel with WiFi and refreshments on board. Comfortable, reliable transfers between UK cities."
@@ -270,7 +270,7 @@ export default function CityToCity() {
       </section>
 
       {/* Popular Routes */}
-      <section className="py-20 bg-gradient-to-b from-gray-900/50 to-white dark:to-black">
+      <section className="py-20 bg-gradient-to-b from-neutral-100/50 dark:from-gray-900/50 to-white dark:to-black">
         <div className="container">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -430,7 +430,7 @@ export default function CityToCity() {
       </section>
 
       {/* App Download Section */}
-      <section className="py-20 bg-gradient-to-b from-gray-900/50 to-white dark:to-black relative overflow-hidden">
+      <section className="py-20 bg-gradient-to-b from-neutral-100/50 dark:from-gray-900/50 to-white dark:to-black relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-white/60 dark:bg-black/60" />
           <img
@@ -546,7 +546,7 @@ export default function CityToCity() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 bg-gradient-to-b from-gray-900/50 to-white dark:to-black relative overflow-hidden">
+      <section className="py-20 bg-gradient-to-b from-neutral-100/50 dark:from-gray-900/50 to-white dark:to-black relative overflow-hidden">
         <div className="container">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

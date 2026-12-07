@@ -80,6 +80,35 @@ booking-widget .lf-capitalize[class*="lf-bg-["]:hover {
   border-color: rgba(227, 165, 1, 0.3) !important;
 }
 
+/* Address suggestion list wherever the widget renders it. Desktop browsers get it
+   teleported to <body> as .lf-dropdown-panel, but iPhone Safari renders it inline
+   inside <booking-widget>, where only the white-text rule matched (white on white).
+   Target the list by its own markup so both placements get the dark theme. */
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] {
+  background: #0d1322 !important;
+  border: 1px solid rgba(227, 165, 1, 0.35) !important;
+  border-radius: 0.9rem !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65) !important;
+  color: #e5e7eb !important;
+}
+
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] .lf-bg-white,
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] .lf-text-black {
+  background: transparent !important;
+  color: #e5e7eb !important;
+}
+
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] .lf-bg-white:hover,
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] .lf-bg-white:active {
+  background: rgba(227, 165, 1, 0.12) !important;
+  color: #fff !important;
+}
+
+[class*="lf-max-h-[200px]"][class*="lf-overflow-y-auto"] [class*="lf-bg-gray"] {
+  background: rgba(227, 165, 1, 0.14) !important;
+  color: #e3a501 !important;
+}
+
 /* Gray section headers inside suggestion lists ("AIRPORT ADDRESSES"). */
 .cdk-overlay-container [class*="lf-bg-gray"],
 .lf-dropdown-panel [class*="lf-bg-gray"] {
