@@ -36,9 +36,9 @@ const PHONE_DISPLAY = "+44 (0)7351 111 355";
 const PHONE_LINK = "tel:+447351111355";
 const WHATSAPP_LINK = "https://wa.me/447351111355";
 const EMAIL = "info@corporatewheels.co.uk";
-// The previous link (g.page/r/CXkLfyisI0GqEAI/review) opened another business ("Zia Health Care").
-// Paste Corporate Wheels' own review link from Google Business Profile → "Ask for reviews" to show the button again.
-const GOOGLE_REVIEW_LINK = "";
+// Corporate Wheels (West Drayton) Google Business Profile, supplied by the client 2026-12-07.
+// (The previous g.page/r/CXkLfyisI0GqEAI link opened another business, "Zia Health Care".)
+const GOOGLE_REVIEW_LINK = "https://share.google/Mnyv6xVeU8htbJF88";
 
 type ThankYouKind = "contact" | "review" | null;
 
