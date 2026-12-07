@@ -42,7 +42,7 @@ const highlights: Highlight[] = [
     image: "/images/corporate-accounts-duty-of-care.jpg",
     alt: "Corporate account manager reviewing a travel dashboard with a Corporate Wheels chauffeur car visible outside",
     imageSide: "left",
-    cta: { label: "Explore Corporate Accounts", to: "/business" },
+    cta: { label: "Explore Corporate Accounts", to: "/services/corporate-travel" },
   },
 ];
 

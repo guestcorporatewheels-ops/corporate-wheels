@@ -53,19 +53,19 @@ const SERVICES = [
     icon: Briefcase,
     title: "Corporate travel",
     text: "Discreet, punctual chauffeurs for meetings, roadshows, and VIP guests.",
-    to: "/business",
+    to: "/services/corporate-travel",
   },
   {
     icon: Clock,
     title: "Hourly hire",
     text: "A dedicated chauffeur who stays with you for as long as you need.",
-    to: "/hourly-hire",
+    to: "/services#hourly-chauffeur-hire",
   },
   {
     icon: RouteIcon,
     title: "City to city",
     text: "Comfortable long-distance journeys in a premium, private vehicle.",
-    to: "/city-to-city",
+    to: "/services#city-to-city-transfers",
   },
 ];
 

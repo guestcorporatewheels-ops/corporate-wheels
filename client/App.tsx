@@ -14,17 +14,11 @@ import {
 } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
-import Business from "./pages/Business";
 import Help from "./pages/Help";
 import Chauffeurs from "./pages/Chauffeurs";
-import HourlyHire from "./pages/HourlyHire";
-import CityToCity from "./pages/CityToCity";
-import ChauffeurHailing from "./pages/ChauffeurHailing";
-import LimousineService from "./pages/LimousineService";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import Contact from "./pages/Contact";
-import Blog from "./pages/Blog";
 import About from "./pages/About";
 import AirportTransfersService from "./pages/AirportTransfersService";
 import CorporateTravelService from "./pages/CorporateTravelService";
@@ -40,13 +34,14 @@ import TailoredLuxuryFleet from "./pages/TailoredLuxuryFleet";
 import Booking from "./pages/Booking";
 import BookFleet from "./pages/BookFleet";
 import ViewAllServices from "./pages/ViewAllServices";
-import ViewAllCities from "./pages/ViewAllCities";
-import ViewAllRoutes from "./pages/ViewAllRoutes";
-import FleetCategory from "./pages/FleetCategory";
+import LuxuryClass from "./pages/fleet/LuxuryClass";
+import SpecialVehicles from "./pages/fleet/SpecialVehicles";
+import ElectricClass from "./pages/fleet/ElectricClass";
+import VintageCars from "./pages/fleet/VintageCars";
 import ExecutiveCars from "./pages/fleet/ExecutiveCars";
 import PremiumSuvFleet from "./pages/fleet/PremiumSuvFleet";
 import ServiceCategory from "./pages/ServiceCategory";
-import WhyChooseUs from "./pages/WhyChooseUs";
+import TransparentPricing from "./pages/TransparentPricing";
 import SocialConnect from "./pages/SocialConnect";
 import Navbar from "@/components/site/Navbar";
 import Footer from "@/components/site/Footer";
@@ -104,30 +99,33 @@ export default function App() {
               <Routes>
                 <Route element={<RootLayout />}>
                   <Route index element={<Index />} />
-                  <Route path="business" element={<Business />} />
+                  <Route path="business" element={<Navigate to="/services/corporate-travel" replace />} />
                   <Route path="chauffeurs" element={<Navigate to="/services" replace />} />
                   <Route path="chauffeur-careers" element={<Chauffeurs />} />
-                  <Route path="chauffeur-hailing" element={<ChauffeurHailing />} />
+                  <Route path="chauffeur-hailing" element={<Navigate to="/services" replace />} />
                   <Route path="help" element={<Help />} />
-                  <Route path="hourly-hire" element={<HourlyHire />} />
-                  <Route path="city-to-city" element={<CityToCity />} />
+                  <Route path="hourly-hire" element={<Navigate to="/services#hourly-chauffeur-hire" replace />} />
+                  <Route path="city-to-city" element={<Navigate to="/services#city-to-city-transfers" replace />} />
                   <Route path="airport-transfer" element={<Navigate to="/services/airport-transfers" replace />} />
-                  <Route path="limousine-service" element={<LimousineService />} />
+                  <Route path="limousine-service" element={<Navigate to="/services" replace />} />
                   <Route path="privacy" element={<Privacy />} />
                   <Route path="terms-and-conditions" element={<Terms />} />
                   <Route path="terms" element={<Navigate to="/terms-and-conditions" replace />} />
                   <Route path="cancellation-refund-policy" element={<CancellationRefundPolicy />} />
                   <Route path="contact" element={<Contact />} />
-                  <Route path="blog" element={<Blog />} />
+                  <Route path="blog" element={<Navigate to="/" replace />} />
                   <Route path="about" element={<About />} />
                   <Route path="booking/*" element={<Booking />} />
                   <Route path="services" element={<ViewAllServices />} />
-                  <Route path="cities" element={<ViewAllCities />} />
-                  <Route path="routes" element={<ViewAllRoutes />} />
+                  <Route path="cities" element={<Navigate to="/#uk-coverage" replace />} />
+                  <Route path="routes" element={<Navigate to="/services#city-to-city-transfers" replace />} />
                   <Route path="fleet/executive-cars" element={<ExecutiveCars />} />
                   <Route path="fleet/business-vans" element={<BusinessVanFleet />} />
                   <Route path="fleet/premium-suvs" element={<PremiumSuvFleet />} />
-                  <Route path="fleet/:categoryId" element={<FleetCategory />} />
+                  <Route path="fleet/luxury-class" element={<LuxuryClass />} />
+                  <Route path="fleet/special-vehicles" element={<SpecialVehicles />} />
+                  <Route path="fleet/electric-class" element={<ElectricClass />} />
+                  <Route path="fleet/vintage-cars" element={<VintageCars />} />
                   <Route path="services/airport-transfers" element={<AirportTransfersService />} />
                   <Route path="services/corporate-travel" element={<CorporateTravelService />} />
                   <Route path="services/london-cruise-transfer" element={<CruisePortTransfers />} />
@@ -138,7 +136,7 @@ export default function App() {
                   <Route path="why-choose-us/elite-chauffeurs" element={<EliteChauffeurs />} />
                   <Route path="why-choose-us/safety-first" element={<SafetyFirst />} />
                   <Route path="why-choose-us/tailored-luxury-fleet" element={<TailoredLuxuryFleet />} />
-                  <Route path="why-choose-us/:chooseId" element={<WhyChooseUs />} />
+                  <Route path="why-choose-us/transparent-pricing" element={<TransparentPricing />} />
                 </Route>
 
                 <Route element={<RootLayout showFooter={false} />}>

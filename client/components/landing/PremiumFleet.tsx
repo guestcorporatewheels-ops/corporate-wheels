@@ -66,7 +66,7 @@ const fleetClasses: FleetClass[] = [
     desc: "The style and exclusive character of England in classical design that match for weddings and VIP events.",
     passengers: "3 passengers",
     suitcases: "2 suitcases",
-    image: "/images/fleet-premium/vintage-classic.jpg",
+    image: "/images/client/rolls-royce-phantom.jpg",
     slug: "vintage-cars",
   },
 ];

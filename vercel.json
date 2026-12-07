@@ -19,6 +19,46 @@
       "permanent": true
     },
     {
+      "source": "/business",
+      "destination": "/services/corporate-travel",
+      "permanent": true
+    },
+    {
+      "source": "/hourly-hire",
+      "destination": "/services#hourly-chauffeur-hire",
+      "permanent": true
+    },
+    {
+      "source": "/city-to-city",
+      "destination": "/services#city-to-city-transfers",
+      "permanent": true
+    },
+    {
+      "source": "/chauffeur-hailing",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/limousine-service",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/cities",
+      "destination": "/#uk-coverage",
+      "permanent": true
+    },
+    {
+      "source": "/routes",
+      "destination": "/services#city-to-city-transfers",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/login",
       "destination": "https://corporatewheels.dashboardloginapp.com/login",
       "permanent": false

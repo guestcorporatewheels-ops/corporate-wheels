@@ -28,14 +28,31 @@ export function ScrollToTop() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  // Scroll to top when the route changes
+  // Scroll to top when the route changes — or to the #section when the URL has one
+  // (e.g. /services#hourly-chauffeur-hire from the old /hourly-hire link).
   useEffect(() => {
-    // small timeout so the page layout has a chance to settle
-    const t = setTimeout(() => {
+    const id = location.hash ? decodeURIComponent(location.hash.slice(1)) : "";
+    let tries = 0;
+    let t: ReturnType<typeof setTimeout>;
+    const run = () => {
+      if (id) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        // The section may not have rendered yet (lazy page); retry briefly.
+        if (tries++ < 20) {
+          t = setTimeout(run, 100);
+          return;
+        }
+      }
       window.scrollTo({ top: 0, behavior: "smooth" });
-    }, 40);
+    };
+    // small timeout so the page layout has a chance to settle
+    t = setTimeout(run, 40);
     return () => clearTimeout(t);
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   return (
     <AnimatePresence>

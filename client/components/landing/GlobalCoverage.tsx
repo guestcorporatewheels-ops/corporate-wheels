@@ -22,7 +22,7 @@ const partnerHubs = [
 
 export default function GlobalCoverage() {
   return (
-    <section className="py-24 relative overflow-hidden border-y border-black/5 dark:border-white/5">
+    <section id="uk-coverage" className="py-24 relative overflow-hidden border-y border-black/5 dark:border-white/5 scroll-mt-24">
       <div className="absolute inset-0 bg-[radial-gradient(50%_50%_at_20%_100%,rgba(230,167,0,0.06),transparent)]" />
       <div className="container relative">
         <SectionHeading
