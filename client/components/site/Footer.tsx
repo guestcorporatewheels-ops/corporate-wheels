@@ -7,7 +7,7 @@ import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/siteConfig";
 const SOCIAL_LINKS = [
   {
     label: "Facebook",
-    href: "https://www.facebook.com/people/Corporate-Wheels/61583863736398/",
+    href: "https://www.facebook.com/profile.php?id=61596764169846",
     icon: (
       <svg viewBox="0 0 24 24" className="h-9 w-9" aria-hidden="true">
         <circle cx="12" cy="12" r="12" fill="#1877F2" />
@@ -22,7 +22,7 @@ const SOCIAL_LINKS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/corporate_wheels",
+    href: "https://www.instagram.com/corporate.wheels/",
     icon: (
       <svg viewBox="0 0 24 24" className="h-9 w-9" aria-hidden="true">
         <defs>
